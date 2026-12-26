@@ -1,0 +1,9 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voltando para o publicador…</title><link rel="stylesheet" href="estilo.css"></head><body><main>
+<h1>Voltando para o publicador…</h1>
+<p id="msg">Se esta página não mudar em alguns segundos, copie o endereço completo da barra do navegador, cole no arquivo <code>_antares/conexao/tiktok-retorno.txt</code> e salve. O publicador continua sozinho.</p>
+<script>
+  // Repassa o retorno do login do TikTok para o publicador rodando no próprio computador.
+  if (location.search) location.replace('http://127.0.0.1:8765/callback' + location.search);
+</script>
+</main></body></html>
